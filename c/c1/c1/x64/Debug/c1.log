@@ -1,0 +1,5 @@
+﻿  test.c
+C:\Users\35257\Desktop\vs项目\c\c1\c1\test.c(19,2): warning C4013: “system”未定义；假设外部返回 int
+C:\Users\35257\Desktop\vs项目\c\c1\c1\test.c(11,6): warning C4047: “初始化”:“int”与“char *”的间接级别不同
+C:\Users\35257\Desktop\vs项目\c\c1\c1\test.c(10,6): warning C4101: “number”: 未引用的局部变量
+  c1.vcxproj -> C:\Users\35257\Desktop\vs项目\c\c1\x64\Debug\c1.exe

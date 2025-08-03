@@ -1,0 +1,5 @@
+﻿  04-函数重载的注意事项.cpp
+C:\Users\35257\Desktop\vs项目\函数提高\函数提高\04-函数重载的注意事项.cpp(33,2): error C2668: “func2”: 对重载函数的调用不明确
+C:\Users\35257\Desktop\vs项目\函数提高\函数提高\04-函数重载的注意事项.cpp(22,6): message : 可能是“void func2(int)”
+C:\Users\35257\Desktop\vs项目\函数提高\函数提高\04-函数重载的注意事项.cpp(17,6): message : 或    “void func2(int,int)”
+C:\Users\35257\Desktop\vs项目\函数提高\函数提高\04-函数重载的注意事项.cpp(33,2): message : 尝试匹配参数列表“(int)”时

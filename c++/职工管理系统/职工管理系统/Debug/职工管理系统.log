@@ -1,0 +1,9 @@
+﻿  boss.cpp
+  employee.cpp
+  manager.cpp
+  workerManager.cpp
+C:\Users\35257\Desktop\vs项目\职工管理系统\职工管理系统\workerManager.cpp(236,11): warning C4553: “==”: 未使用表达式结果；是否打算使用“=”?
+C:\Users\35257\Desktop\vs项目\职工管理系统\职工管理系统\workerManager.cpp(240,11): warning C4553: “==”: 未使用表达式结果；是否打算使用“=”?
+  职工管理系统.cpp
+  正在生成代码...
+  职工管理系统.vcxproj -> C:\Users\35257\Desktop\vs项目\职工管理系统\Debug\职工管理系统.exe
